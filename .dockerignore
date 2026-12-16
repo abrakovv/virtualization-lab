@@ -1,0 +1,15 @@
+.git
+.gitignore
+.dockerignore
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+*.py[cod]
+__pycache__/
+.venv/
+venv/
+*.pem
+*.key
+app/data/
